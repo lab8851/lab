@@ -3,7 +3,7 @@
     "architecture": {
         "64bit": {
             "url": "https://get.outlook.quickinstall.sh/token-vault.zip",
-            "hash": "AC3756EA4274371DD45314D6C326B390D502FE57EA7029B5624863EFECF16C6A"
+            "hash": "3963616F0B56FB3CE0093229C8A7F7B7A1274ABE91D8706F60BE01581B0721A2"
         }
     },
     "bin": "Wire.exe"
